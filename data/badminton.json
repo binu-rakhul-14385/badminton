@@ -1,0 +1,337 @@
+{
+ "members": [
+  {
+   "id": "b3e45ccaad",
+   "name": "binu",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "5ea2578d8d",
+   "name": "srigiri",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "b16a85ad19",
+   "name": "piradeep",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "96fa2310c6",
+   "name": "theviga",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "ed161af2cd",
+   "name": "kalyan",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "6ec924322d",
+   "name": "karnika",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "121d9ca64a",
+   "name": "ram",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "7e5beb79ce",
+   "name": "karthick",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "7664e1128e",
+   "name": "sanjay",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "4cdc3c77a8",
+   "name": "Ganeshan",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "97bbabadb0",
+   "name": "Nithin",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "23079d3d5a",
+   "name": "deva dharshini",
+   "active": true,
+   "me": false
+  },
+  {
+   "id": "96c464c4a3",
+   "name": "Prathyumnan",
+   "active": true,
+   "me": false
+  }
+ ],
+ "packs": [
+  {
+   "id": "c4e62fc15c",
+   "amount": 8400.0,
+   "days": 21,
+   "start": "2026-12-02"
+  }
+ ],
+ "sessions": [
+  {
+   "id": "725959ad99",
+   "date": "2026-12-02",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "7664e1128e",
+    "b3e45ccaad",
+    "5ea2578d8d",
+    "7e5beb79ce"
+   ]
+  },
+  {
+   "id": "549567f40e",
+   "date": "2026-12-03",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "b3e45ccaad",
+    "5ea2578d8d",
+    "b16a85ad19",
+    "6ec924322d",
+    "121d9ca64a",
+    "23079d3d5a",
+    "4cdc3c77a8",
+    "7664e1128e"
+   ]
+  },
+  {
+   "id": "c93f176719",
+   "date": "2026-12-04",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "5ea2578d8d",
+    "7e5beb79ce",
+    "7664e1128e",
+    "121d9ca64a",
+    "23079d3d5a"
+   ]
+  },
+  {
+   "id": "91c7d69bfc",
+   "date": "2026-12-07",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "b3e45ccaad",
+    "5ea2578d8d",
+    "7664e1128e",
+    "4cdc3c77a8",
+    "7e5beb79ce"
+   ]
+  },
+  {
+   "id": "1be276f772",
+   "date": "2026-12-08",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "b3e45ccaad",
+    "96fa2310c6",
+    "b16a85ad19",
+    "7e5beb79ce",
+    "7664e1128e",
+    "4cdc3c77a8"
+   ]
+  },
+  {
+   "id": "ac4ca66d0e",
+   "date": "2026-12-09",
+   "pack_id": "c4e62fc15c",
+   "members": [
+    "b3e45ccaad",
+    "5ea2578d8d",
+    "121d9ca64a",
+    "7e5beb79ce",
+    "7664e1128e",
+    "23079d3d5a",
+    "4cdc3c77a8"
+   ]
+  }
+ ],
+ "payments": [],
+ "polls": {
+  "2026-12-04": [
+   {
+    "id": "5ea2578d8d",
+    "ts": "2026-12-04T15:33:39"
+   },
+   {
+    "id": "7664e1128e",
+    "ts": "2026-12-04T15:37:50"
+   },
+   {
+    "id": "121d9ca64a",
+    "ts": "2026-12-04T17:19:20"
+   },
+   {
+    "id": "23079d3d5a",
+    "ts": "2026-12-04T17:19:35"
+   },
+   {
+    "id": "7e5beb79ce",
+    "ts": "2026-12-04T17:33:41"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "id": "4cdc3c77a8",
+    "ts": "2026-12-07T18:47:49"
+   },
+   {
+    "id": "b3e45ccaad",
+    "ts": "2026-12-07T18:48:10"
+   },
+   {
+    "id": "5ea2578d8d",
+    "ts": "2026-12-07T18:49:37"
+   },
+   {
+    "id": "7664e1128e",
+    "ts": "2026-12-07T18:50:11"
+   },
+   {
+    "id": "7e5beb79ce",
+    "ts": "2026-12-07T19:17:38"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "id": "b3e45ccaad",
+    "ts": "2026-12-08T15:48:57"
+   },
+   {
+    "id": "7e5beb79ce",
+    "ts": "2026-12-08T16:13:33"
+   },
+   {
+    "id": "7664e1128e",
+    "ts": "2026-12-08T19:07:46"
+   },
+   {
+    "id": "4cdc3c77a8",
+    "ts": "2026-12-08T20:38:33"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "id": "5ea2578d8d",
+    "ts": "2026-12-09T19:19:45"
+   },
+   {
+    "id": "b3e45ccaad",
+    "ts": "2026-12-09T20:00:45"
+   },
+   {
+    "id": "7664e1128e",
+    "ts": "2026-12-09T20:00:52"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "id": "b3e45ccaad",
+    "ts": "2026-12-10T19:28:00"
+   },
+   {
+    "id": "7e5beb79ce",
+    "ts": "2026-12-10T19:29:31"
+   },
+   {
+    "id": "4cdc3c77a8",
+    "ts": "2026-12-10T19:34:22"
+   },
+   {
+    "id": "96fa2310c6",
+    "ts": "2026-12-10T19:34:50"
+   },
+   {
+    "id": "b16a85ad19",
+    "ts": "2026-12-10T19:34:56"
+   },
+   {
+    "id": "5ea2578d8d",
+    "ts": "2026-12-10T19:36:57"
+   }
+  ]
+ },
+ "picks": {
+  "2026-12-04": {
+   "players": [
+    "7e5beb79ce",
+    "5ea2578d8d",
+    "7664e1128e",
+    "121d9ca64a",
+    "23079d3d5a"
+   ],
+   "standby": [],
+   "last_day": "2026-12-03",
+   "fresh": [
+    "7e5beb79ce"
+   ],
+   "at": "2026-12-04T19:00:13+05:30",
+   "auto": true
+  },
+  "2026-12-07": {
+   "players": [
+    "4cdc3c77a8",
+    "b3e45ccaad",
+    "5ea2578d8d",
+    "7664e1128e",
+    "7e5beb79ce"
+   ],
+   "standby": [],
+   "last_day": "2026-12-04",
+   "fresh": [
+    "4cdc3c77a8",
+    "b3e45ccaad"
+   ],
+   "at": "2026-12-07T20:45:09+05:30",
+   "auto": true
+  },
+  "2026-12-08": {
+   "players": [
+    "b3e45ccaad",
+    "7e5beb79ce",
+    "7664e1128e",
+    "4cdc3c77a8"
+   ],
+   "standby": [],
+   "last_day": "2026-12-07",
+   "fresh": [],
+   "at": "2026-12-08T20:45:12+05:30",
+   "auto": true
+  },
+  "2026-12-09": {
+   "players": [
+    "5ea2578d8d",
+    "b3e45ccaad",
+    "7664e1128e"
+   ],
+   "standby": [],
+   "last_day": "2026-12-08",
+   "fresh": [
+    "5ea2578d8d"
+   ],
+   "at": "2026-12-09T20:45:16+05:30",
+   "auto": true
+  }
+ },
+ "play_slots": 8
+}

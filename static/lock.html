@@ -1,0 +1,88 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Badminton</title>
+<link rel=preconnect href=https://fonts.googleapis.com><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" rel=stylesheet>
+<link rel=icon type=image/png href="/phoenix-64.png">
+<style>
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+:root{color-scheme:light;--bg:#fbf4f1;--card:rgba(255,255,255,.64);--line:rgba(80,20,10,.1);--ink:#1f0f0b;--ink-2:#5a4039;--ink-3:#9a7f77;--a1:#dc3a1f;--a1b:#a8161a;--a2:#e07b00;--a3:#c99400;--bad:#c8283e;--glow:rgba(220,58,31,.32);--aur1:rgba(255,90,40,.32);--aur2:rgba(255,170,40,.24);--aur3:rgba(220,40,60,.18);--dot:rgba(80,20,10,.18)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a0605;--card:rgba(30,16,13,.55);--line:rgba(255,220,200,.09);--ink:#fbf4f1;--ink-2:#d0bcb4;--ink-3:#957e76;--a1:#f04a2a;--a1b:#b91c1c;--a2:#ff9f1c;--a3:#ffd166;--bad:#ff6b7a;--glow:rgba(240,74,42,.45);--aur1:rgba(255,70,30,.40);--aur2:rgba(255,150,30,.20);--aur3:rgba(200,20,40,.28);--dot:rgba(255,220,200,.18)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a0605;--card:rgba(30,16,13,.55);--line:rgba(255,220,200,.09);--ink:#fbf4f1;--ink-2:#d0bcb4;--ink-3:#957e76;--a1:#f04a2a;--a1b:#b91c1c;--a2:#ff9f1c;--a3:#ffd166;--bad:#ff6b7a;--glow:rgba(240,74,42,.45);--aur1:rgba(255,70,30,.40);--aur2:rgba(255,150,30,.20);--aur3:rgba(200,20,40,.28);--dot:rgba(255,220,200,.18)}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{min-height:100vh;display:grid;place-items:center;padding:16px;background:var(--bg);color:var(--ink);font-family:Geist,Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+.aur{position:fixed;inset:-20vmax;z-index:-2;filter:blur(50px);transition:transform 1s cubic-bezier(.16,1,.3,1),opacity 1s;
+  background:radial-gradient(30vmax 30vmax at 22% 28%,var(--aur1),transparent 70%),radial-gradient(28vmax 26vmax at 78% 22%,var(--aur2),transparent 70%),radial-gradient(28vmax 30vmax at 58% 82%,var(--aur3),transparent 70%);
+  animation:aurora 22s ease-in-out infinite alternate}
+.dots{position:fixed;inset:0;z-index:-1;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:24px 24px;opacity:.6;
+  -webkit-mask-image:radial-gradient(circle at 50% 45%,#000,transparent 62%);mask-image:radial-gradient(circle at 50% 45%,#000,transparent 62%)}
+.box{position:relative;width:min(380px,100%);padding:34px 30px 26px;border-radius:30px;background:var(--card);border:1px solid var(--line);text-align:center;
+  backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%);box-shadow:0 40px 90px -36px rgba(0,0,0,.6);animation:enter 1s cubic-bezier(.16,1,.3,1) both}
+.box::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 55%,var(--a1),var(--a2),var(--a3),transparent);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+.mark{position:relative;width:66px;height:66px;margin:0 auto 18px;border-radius:21px;padding:2px;background:conic-gradient(from var(--ang),var(--a1),var(--a2),var(--a3),var(--a1));animation:spin 6s linear infinite,bob 5s ease-in-out infinite,ember 3.2s ease-in-out infinite;box-shadow:0 20px 44px -14px var(--glow)}
+.mark img{display:block;width:100%;height:100%;border-radius:19px;object-fit:cover;background:#000}
+@keyframes ember{50%{box-shadow:0 20px 50px -8px var(--glow),0 0 30px -6px var(--a2)}}
+.hi{font-size:12.5px;color:var(--ink-3);font-weight:500;min-height:17px}.hi b{font-family:"Geist Mono",ui-monospace,monospace;font-weight:500;color:var(--ink-2)}
+h1{font-size:25px;letter-spacing:-.04em;margin:8px 0 4px;font-weight:700}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 22px;line-height:1.5}
+.steps{display:flex;gap:6px;justify-content:center;margin:-10px 0 18px}.steps span{width:22px;height:4px;border-radius:4px;background:var(--dot);transition:width .6s cubic-bezier(.34,1.56,.64,1),background .4s}
+.steps span.on{width:38px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.pin{position:relative;display:flex;justify-content:center;align-items:center;gap:13px;height:46px;margin-bottom:18px;cursor:text}
+.pin i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--dot);transition:border-color .25s,background .25s,box-shadow .25s}
+.pin i.f{border-color:transparent;background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 0 14px var(--glow)}
+.pin i.new{animation:pop .5s cubic-bezier(.34,1.56,.64,1)}
+.pin.focus i.next{border-color:var(--a1);animation:blink 1.1s ease-in-out infinite}
+.pin input{position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;font-size:16px;caret-color:transparent;cursor:text}
+.go{position:relative;overflow:hidden;width:100%;padding:13px;border-radius:16px;border:0;color:#fff;font:inherit;font-weight:600;font-size:14.5px;cursor:pointer;
+  background:linear-gradient(135deg,var(--a1),var(--a1b));box-shadow:0 16px 32px -16px var(--glow);transition:transform .5s cubic-bezier(.34,1.56,.64,1),opacity .25s,filter .25s}
+.go::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.go:not(:disabled):hover::after{transform:translateX(120%)}.go:not(:disabled):hover{transform:translateY(-2px)}.go:active{transform:scale(.97)}
+.go:disabled{opacity:.45;cursor:default;filter:saturate(.6)}
+.go.busy{color:transparent}.go.busy::before{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;animation:rot .7s linear infinite}
+.err{color:var(--bad);font-size:12.5px;min-height:18px;margin-top:12px;font-weight:500}
+.foot{margin-top:14px;font-size:11px;color:var(--ink-3);display:flex;gap:7px;justify-content:center;align-items:center}
+.foot i{width:6px;height:6px;border-radius:50%;background:#3fbf6a;box-shadow:0 0 8px #3fbf6a}
+.box.shake{animation:shake .5s cubic-bezier(.36,.07,.19,.97)}
+.box.ok{animation:out .7s cubic-bezier(.16,1,.3,1) forwards}
+body.bloom .aur{transform:scale(1.35);opacity:.9}
+@keyframes enter{from{opacity:0;transform:translateY(24px) scale(.96);filter:blur(8px)}}
+@keyframes out{to{opacity:0;transform:scale(1.06);filter:blur(10px)}}
+@keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-8px)}40%,60%{transform:translateX(8px)}}
+@keyframes pop{0%{transform:scale(.3)}100%{transform:scale(1)}}
+@keyframes blink{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--a1) 18%,transparent)}}
+@keyframes spin{to{--ang:360deg}}@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes aurora{0%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(4vmax,-3vmax,0) rotate(10deg)}100%{transform:translate3d(-3vmax,4vmax,0) rotate(-8deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class=aur></div><div class=dots></div>
+<form class=box id=f>
+<div class=mark><img src="/phoenix.gif" alt="" width="62" height="62"></div>
+<div class=hi id=hi>&nbsp;</div>
+<h1 id=t>__TITLE__</h1><p class=sub id=s>__SUB__</p>__STEPS__
+<label class=pin id=pin><input id=p type=password inputmode=numeric pattern="[0-9]*" autocomplete=__AC__ maxlength=8 autofocus aria-label=Passcode></label>
+<button class=go id=go disabled>__BTN__</button>
+<div class=err id=e role=alert></div>
+<div class=foot><i></i>Badminton · Binu only · <a href="/play" style="color:inherit">members' page</a></div>
+</form>
+<script>
+(()=>{let th='light';try{th=localStorage.getItem('pxTheme')||'light'}catch(x){}document.documentElement.dataset.theme=th;
+const MODE='__MODE__',$=id=>document.getElementById(id),f=$('f'),p=$('p'),pin=$('pin'),go=$('go'),e=$('e'),t=$('t'),s=$('s'),hi=$('hi');
+const T0=t.textContent,S0=s.textContent;let first=null,last=0;
+const tick=()=>{const d=new Date(),h=d.getHours(),g=h<5?'Still up':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+  hi.innerHTML=g+', Binu · <b>'+d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+'</b>'};tick();setInterval(tick,10000);
+function steps(n){document.querySelectorAll('.steps span').forEach((x,i)=>x.classList.toggle('on',i===n-1))}
+function dots(){p.value=p.value.replace(/\D/g,'').slice(0,8);const n=p.value.length,k=Math.max(6,n);pin.querySelectorAll('i').forEach(x=>x.remove());
+  for(let i=0;i<k;i++){const d=document.createElement('i');if(i<n)d.className='f'+(i===n-1&&n>last?' new':'');else if(i===n)d.className='next';pin.insertBefore(d,p)}
+  last=n;go.disabled=n<6&&p.value!=='0000'}
+function fail(m){e.textContent=m;f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');p.value='';last=0;
+  if(MODE==='setup'){first=null;t.textContent=T0;s.textContent=S0;steps(1)}go.classList.remove('busy');dots();p.focus()}
+p.addEventListener('input',()=>{e.textContent='';dots()});
+p.addEventListener('focus',()=>pin.classList.add('focus'));p.addEventListener('blur',()=>pin.classList.remove('focus'));
+f.addEventListener('click',ev=>{if(ev.target!==go)p.focus()});
+f.onsubmit=async ev=>{ev.preventDefault();if(p.value.length<6&&p.value!=='0000')return;
+  if(MODE==='setup'&&first===null){first=p.value;p.value='';last=0;t.textContent='Confirm it';s.textContent='Type the same passcode once more.';steps(2);dots();p.focus();return}
+  go.disabled=true;go.classList.add('busy');
+  const body=MODE==='setup'?{pin:first,confirm:p.value,key:new URLSearchParams(location.search).get('key')||''}:{pin:p.value};
+  try{const r=await fetch(MODE==='setup'?'/auth/setup':'/auth/login',{method:'POST',headers:{'Content-Type':'application/json','X-Requested-With':'fetch'},body:JSON.stringify(body)});
+    const j=await r.json();if(j.ok){f.classList.add('ok');document.body.classList.add('bloom');setTimeout(()=>location.replace('/admin'),620);return}fail(j.error||'Try again')}
+  catch(x){fail('Server not reachable')}};
+dots();steps(1)})();
+</script></body></html>

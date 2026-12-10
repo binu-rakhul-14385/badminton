@@ -1,0 +1,12 @@
+# never in git: the passcode hash, the one-time setup key, logs, certificates
+data/auth.json
+data/setup.key
+logs/
+certs/
+*.pem
+*.key
+*.crt
+# Phoenix (finance) console source - not part of badminton
+console-source-index.html
+__pycache__/
+.DS_Store
